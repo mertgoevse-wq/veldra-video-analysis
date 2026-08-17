@@ -1,0 +1,27 @@
+{
+    "programs": [
+
+    ],
+    "stream_groups": [
+
+    ],
+    "streams": [
+        {
+            "index": 0,
+            "codec_name": "h264",
+            "width": 1080,
+            "height": 2340,
+            "pix_fmt": "yuv420p",
+            "r_frame_rate": "90000/1",
+            "avg_frame_rate": "9843500/120083",
+            "duration": "240.166000",
+            "nb_frames": "19687"
+        }
+    ],
+    "format": {
+        "filename": "/data/data/com.termux/files/home/storage/downloads/Screen_Recording_20260817_172735_VELDRA.mp4",
+        "duration": "240.166000",
+        "size": "195730214",
+        "bit_rate": "6519830"
+    }
+}
